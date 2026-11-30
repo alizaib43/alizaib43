@@ -1,4 +1,2 @@
-- 👋 Hi, I’m @alizaib43
-- 👀 I’m a lerner and editer 
-- 🌱 I’m currently learning web development
-- 📫 If you want me to create something you can at upwork or message me
+Hi, I am alizaib.
+You will see web project on this page.
